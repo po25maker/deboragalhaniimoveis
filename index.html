@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Débora Camila Galhani da Costa | Corretora de Imóveis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f7fbfb; --surface:#ffffff; --text:#18202e; --muted:#5b6678; --line:#e3ecef;
+  --aqua:#5fd8c8; --blue:#5b8cf0; --violet:#8a63e8;
+  --grad:linear-gradient(120deg,#5fd8c8 0%,#5b8cf0 52%,#8a63e8 100%);
+  --soft:linear-gradient(135deg,rgba(95,216,200,.18),rgba(91,140,240,.12) 55%,rgba(138,99,232,.18));
+  --btn-text:#0f1626;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1220; --surface:#141b2d; --text:#eef2f9; --muted:#9aa6bd; --line:#232c44;
+    --soft:linear-gradient(135deg,rgba(95,216,200,.12),rgba(91,140,240,.10) 55%,rgba(138,99,232,.16));
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1220; --surface:#141b2d; --text:#eef2f9; --muted:#9aa6bd; --line:#232c44;
+  --soft:linear-gradient(135deg,rgba(95,216,200,.12),rgba(91,140,240,.10) 55%,rgba(138,99,232,.16));
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:'Fraunces',Georgia,serif;font-size:1.15rem}
+.brand span{display:block;font-family:'Manrope',sans-serif;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+nav ul{display:flex;gap:28px;list-style:none;padding:0;font-size:.9rem;color:var(--muted)}
+nav a:hover{color:var(--text)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 28px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--grad);color:var(--btn-text);box-shadow:0 10px 30px -10px rgba(91,140,240,.55)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px rgba(138,99,232,.6)}
+.btn-ghost{border-color:var(--line);background:var(--surface);color:var(--text)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--blue)}
+.btn-sm{padding:10px 20px;font-size:.85rem}
+
+/* hero */
+.hero{position:relative;padding:96px 0 88px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(80px);opacity:.5;z-index:0}
+.hero::before{width:420px;height:420px;background:var(--aqua);top:-120px;left:-120px;opacity:.35}
+.hero::after{width:460px;height:460px;background:var(--violet);right:-140px;bottom:-160px;opacity:.28}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.hero h1{font-size:clamp(2.4rem,6.4vw,4.6rem);max-width:15ch}
+.hero p.lead{margin-top:26px;max-width:46ch;color:var(--muted);font-size:1.1rem}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.creci{margin-top:44px;display:inline-block;padding:8px 18px;border:1px solid var(--line);border-radius:999px;font-size:.8rem;color:var(--muted);background:var(--surface)}
+
+/* sections */
+section{padding:84px 0}
+.head{max-width:560px;margin-bottom:48px}
+.head .eyebrow{margin-bottom:14px}
+.head h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--aqua)}
+.card .num{font-family:'Fraunces',serif;font-size:1.5rem;display:block;margin-bottom:18px}
+.card h3{font-size:1.25rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.95rem}
+
+.about{background:var(--soft)}
+.about .box{display:grid;gap:40px;grid-template-columns:1fr;align-items:center}
+@media(min-width:800px){.about .box{grid-template-columns:1fr 1.2fr}}
+.mark{aspect-ratio:1/1;max-width:340px;width:100%;border-radius:32px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:5rem;color:#0f1626;opacity:.92}
+.about p{color:var(--muted);margin-top:18px;max-width:52ch}
+.notice{margin-top:26px;padding-left:16px;border-left:2px solid var(--blue);font-size:.95rem;color:var(--text)}
+
+.contact{text-align:center}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:32px;padding:64px 24px;position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;inset:0;background:var(--soft);z-index:0}
+.panel>*{position:relative;z-index:1}
+.panel h2{font-size:clamp(1.8rem,4vw,2.6rem);max-width:18ch;margin:0 auto}
+.panel p{color:var(--muted);margin:18px auto 0;max-width:44ch}
+.panel .cta{justify-content:center}
+.tel{display:block;margin-top:26px;font-size:.9rem;color:var(--muted)}
+
+footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+
+@media(max-width:680px){
+  nav ul{display:none}
+  .hero{padding:64px 0 56px}
+  section{padding:60px 0}
+  .btn{width:100%}
+  .btn-sm{width:auto}
+  .cta{flex-direction:column}
+}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(10,14,26,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+.ov.on{display:flex}
+.dlg{background:var(--surface);border:1px solid var(--line);border-radius:28px;width:100%;max-width:520px;max-height:calc(100% - 20px);overflow-y:auto;padding:32px 28px;position:relative}
+.dlg h3{font-size:1.5rem;margin-bottom:6px}
+.dlg .sub{color:var(--muted);font-size:.92rem;margin-bottom:24px}
+.q{margin-bottom:22px}
+.q>label,.q>span.t{display:block;font-size:.8rem;font-weight:600;letter-spacing:.04em;margin-bottom:10px}
+.q input[type=text]{width:100%;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:.95rem;outline:none}
+.q input[type=text]:focus{border-color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:.88rem;color:var(--muted);transition:all .2s}
+.chips input:checked+span{background:var(--grad);color:var(--btn-text);border-color:transparent;font-weight:600}
+.chips input:focus-visible+span{outline:2px solid var(--blue)}
+.err{color:#e0566b;font-size:.82rem;min-height:1.2em;margin-bottom:10px}
+.close{position:absolute;top:16px;right:18px;background:none;border:0;color:var(--muted);font:inherit;font-size:.85rem;cursor:pointer}
+.dlg .btn{width:100%}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="brand">Débora Galhani<span>Corretora de Imóveis</span></a>
+    <nav><ul>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul></nav>
+    <a class="btn btn-primary btn-sm" href="https://wa.me/5519997770601?text=Ol%C3%A1%2C%20D%C3%A9bora!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20compra%20ou%20venda%20de%20im%C3%B3veis." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <p class="eyebrow">Compra e venda de imóveis</p>
+    <h1>O imóvel certo, <span class="grad-text">com clareza e cuidado.</span></h1>
+    <p class="lead">Atendimento próximo e transparente para quem quer comprar ou vender com segurança, do primeiro contato à entrega das chaves.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://wa.me/5519997770601?text=Ol%C3%A1%2C%20D%C3%A9bora!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20compra%20ou%20venda%20de%20im%C3%B3veis." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="btn btn-ghost" href="https://instagram.com/deboragalhaniimoveis" target="_blank" rel="noopener">Ver o Instagram</a>
+    </div>
+    <span class="creci">CRECI 262843</span>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Serviços</p>
+      <h2>Do primeiro interesse à <span class="grad-text">assinatura.</span></h2>
+    </div>
+    <div class="grid">
+      <div class="card"><span class="num grad-text">01</span><h3>Compra</h3><p>Busca personalizada de imóveis alinhados ao seu perfil, orçamento e momento de vida.</p></div>
+      <div class="card"><span class="num grad-text">02</span><h3>Venda</h3><p>Estratégia de divulgação e negociação para valorizar o seu imóvel e vender com tranquilidade.</p></div>
+      <div class="card"><span class="num grad-text">03</span><h3>Avaliação</h3><p>Análise de mercado para definir um preço justo e competitivo para o seu imóvel.</p></div>
+      <div class="card"><span class="num grad-text">04</span><h3>Orientação</h3><p>Acompanhamento na documentação e no financiamento, para que cada etapa seja clara.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="sobre">
+  <div class="wrap box">
+    <div class="mark" aria-hidden="true">DG</div>
+    <div>
+      <p class="eyebrow">Sobre</p>
+      <h2 style="font-size:clamp(1.8rem,4vw,2.6rem)">Débora Camila <span class="grad-text">Galhani da Costa</span></h2>
+      <p>Corretora de imóveis registrada, com atuação dedicada a compra e venda. O foco é um atendimento humano, honesto e sem pressa, em que cada decisão é tomada com informação e confiança.</p>
+      <p class="notice">Atuação exclusiva em compra e venda. Não trabalho com aluguéis.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="wrap">
+    <div class="panel">
+      <p class="eyebrow">Contato</p>
+      <h2>Vamos conversar sobre o seu <span class="grad-text">próximo passo?</span></h2>
+      <p>Conte o que você procura ou o que deseja vender. O retorno é direto e sem compromisso.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://wa.me/5519997770601?text=Ol%C3%A1%2C%20D%C3%A9bora!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20compra%20ou%20venda%20de%20im%C3%B3veis." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+5519997770601">Ligar (19) 99777-0601</a>
+        <a class="btn btn-ghost" href="https://instagram.com/deboragalhaniimoveis" target="_blank" rel="noopener">@deboragalhaniimoveis</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Débora Camila Galhani da Costa</span>
+    <span>CRECI 262843 · Compra e venda de imóveis</span>
+  </div>
+</footer>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="qt">
+  <div class="dlg">
+    <button class="close" id="cl" type="button">Fechar</button>
+    <h3 id="qt">Antes de começar</h3>
+    <p class="sub">Responda rapidinho para que a Débora já saiba como ajudar você.</p>
+    <div class="q"><label for="f-nome">Seu nome</label><input type="text" id="f-nome" autocomplete="name" placeholder="Como posso te chamar?"></div>
+    <div class="q"><span class="t">Você quer</span><div class="chips">
+      <label><input type="radio" name="obj" value="comprar"><span>Comprar</span></label>
+      <label><input type="radio" name="obj" value="vender"><span>Vender</span></label></div></div>
+    <div class="q" id="q-fin" hidden><span class="t">Pretende financiar?</span><div class="chips">
+      <label><input type="radio" name="fin" value="com financiamento"><span>Com financiamento</span></label>
+      <label><input type="radio" name="fin" value="sem financiamento (à vista)"><span>Sem financiamento</span></label></div></div>
+    <div class="q"><span class="t">Tipo de imóvel</span><div class="chips">
+      <label><input type="radio" name="tipo" value="casa"><span>Casa</span></label>
+      <label><input type="radio" name="tipo" value="apartamento"><span>Apartamento</span></label>
+      <label><input type="radio" name="tipo" value="terreno"><span>Terreno</span></label>
+      <label><input type="radio" name="tipo" value="imóvel comercial"><span>Comercial</span></label></div></div>
+    <div class="q"><label for="f-reg">Cidade ou região de interesse</label><input type="text" id="f-reg" placeholder="Ex.: Campinas"></div>
+    <div class="q"><span class="t">Faixa de valor</span><div class="chips">
+      <label><input type="radio" name="val" value="até R$ 300 mil"><span>Até R$ 300 mil</span></label>
+      <label><input type="radio" name="val" value="de R$ 300 a 600 mil"><span>R$ 300 a 600 mil</span></label>
+      <label><input type="radio" name="val" value="de R$ 600 mil a 1 milhão"><span>R$ 600 mil a 1 milhão</span></label>
+      <label><input type="radio" name="val" value="acima de R$ 1 milhão"><span>Acima de R$ 1 milhão</span></label></div></div>
+    <div class="q"><span class="t">Prazo</span><div class="chips">
+      <label><input type="radio" name="pz" value="o quanto antes"><span>O quanto antes</span></label>
+      <label><input type="radio" name="pz" value="em até 3 meses"><span>Até 3 meses</span></label>
+      <label><input type="radio" name="pz" value="sem pressa"><span>Sem pressa</span></label></div></div>
+    <p class="err" id="er"></p>
+    <a class="btn btn-primary" id="go" href="https://wa.me/5519997770601" target="_blank" rel="noopener">Continuar no WhatsApp</a>
+  </div>
+</div>
+<script>
+(function(){
+  var ov=document.getElementById('ov'),er=document.getElementById('er'),NUM='5519997770601';
+  function val(n){var e=document.querySelector('input[name='+n+']:checked');return e?e.value:''}
+  function open_(){ov.classList.add('on');document.getElementById('f-nome').focus()}
+  function close_(){ov.classList.remove('on')}
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
+    a.removeAttribute('href');a.removeAttribute('target');
+    a.setAttribute('role','button');a.setAttribute('tabindex','0');a.style.cursor='pointer';
+    a.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();open_()});
+    a.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open_()}});
+  });
+  document.getElementById('cl').addEventListener('click',close_);
+  ov.addEventListener('click',function(e){if(e.target===ov)close_()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close_()});
+  function build(chk){
+    var nome=document.getElementById('f-nome').value.trim(),obj=val('obj'),tipo=val('tipo'),
+        reg=document.getElementById('f-reg').value.trim(),v=val('val'),pz=val('pz');
+    if(!nome||!obj){if(chk)er.textContent='Informe seu nome e se deseja comprar ou vender.';return false}
+    er.textContent='';
+    var m='Olá, Débora! Vim pelo seu site. Meu nome é '+nome+'.';
+    m+=' Quero '+obj+(tipo?' um(a) '+tipo:' um imóvel')+(reg?' na região de '+reg:'')+'.';
+    if(v)m+=' Faixa de valor: '+v+'.';
+    if(pz)m+=' Prazo: '+pz+'.';
+    if(obj==='comprar'&&val('fin'))m+=' Pagamento: '+val('fin')+'.';
+    go.href='https://wa.me/'+NUM+'?text='+encodeURIComponent(m);
+    return true;
+  }
+  var go=document.getElementById('go');
+  ov.addEventListener('input',function(){build(false)});
+  ov.addEventListener('change',function(){document.getElementById('q-fin').hidden=(val('obj')!=='comprar');build(false)});
+  go.addEventListener('click',function(e){
+    if(!build(true)){e.preventDefault();return}
+    setTimeout(close_,400);
+  });
+})();
+</script>
+</body>
+</html>
